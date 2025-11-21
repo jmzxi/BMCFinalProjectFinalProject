@@ -7,9 +7,9 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:497549212515:android:87d6dbfde7af580f4bf156",
+        "mobilesdk_app_id": "1:497549212515:android:c207b0e93a0950b04bf156",
         "android_client_info": {
-          "package_name": "com.example.ecommerce_app"
+          "package_name": "com.example.articraft"
         }
       },
       "oauth_client": [

@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'dart:convert';
+// removed unused imports
 
 // This is the CartItem model (from Module 9)
 class CartItem {
@@ -20,12 +19,7 @@ class CartItem {
 
   // Convert to Map for JSON/Firestore
   Map<String, dynamic> toJson() {
-    return {
-      'id': id,
-      'name': name,
-      'price': price,
-      'quantity': quantity,
-    };
+    return {'id': id, 'name': name, 'price': price, 'quantity': quantity};
   }
 
   // Create from Map
@@ -96,12 +90,9 @@ class CartProvider with ChangeNotifier {
       _items[index].quantity += quantity;
     } else {
       // If NO: Add the item with the specified quantity
-      _items.add(CartItem(
-        id: id,
-        name: name,
-        price: price,
-        quantity: quantity,
-      ));
+      _items.add(
+        CartItem(id: id, name: name, price: price, quantity: quantity),
+      );
     }
 
     _saveCart();
@@ -127,8 +118,9 @@ class CartProvider with ChangeNotifier {
     }
 
     try {
-      final List<Map<String, dynamic>> cartData =
-          _items.map((item) => item.toJson()).toList();
+      final List<Map<String, dynamic>> cartData = _items
+          .map((item) => item.toJson())
+          .toList();
 
       // Get all our new calculated values
       final double sub = subtotal;
@@ -148,8 +140,8 @@ class CartProvider with ChangeNotifier {
         'createdAt': FieldValue.serverTimestamp(),
       });
     } catch (e) {
-      print('Error placing order: $e');
-      throw e;
+      debugPrint('Error placing order: $e');
+      rethrow;
     }
   }
 
@@ -157,8 +149,9 @@ class CartProvider with ChangeNotifier {
   Future<void> _saveCart() async {
     if (_userId == null) return;
     try {
-      final List<Map<String, dynamic>> cartData =
-          _items.map((item) => item.toJson()).toList();
+      final List<Map<String, dynamic>> cartData = _items
+          .map((item) => item.toJson())
+          .toList();
       await _firestore
           .collection('users')
           .doc(_userId)
@@ -166,7 +159,7 @@ class CartProvider with ChangeNotifier {
           .doc('current_cart')
           .set({'items': cartData});
     } catch (e) {
-      print('Error saving cart: $e');
+      debugPrint('Error saving cart: $e');
     }
   }
 
@@ -183,12 +176,11 @@ class CartProvider with ChangeNotifier {
       if (doc.exists && doc.data() != null) {
         final List<dynamic> cartData = doc.data()!['items'];
         _items.clear();
-        _items.addAll(
-            cartData.map((item) => CartItem.fromJson(item)).toList());
+        _items.addAll(cartData.map((item) => CartItem.fromJson(item)).toList());
         notifyListeners();
       }
     } catch (e) {
-      print('Error loading cart: $e');
+      debugPrint('Error loading cart: $e');
     }
   }
 }

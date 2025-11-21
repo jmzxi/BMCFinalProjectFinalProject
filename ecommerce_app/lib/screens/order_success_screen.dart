@@ -1,5 +1,5 @@
 // [Module 10_ Checkout & Order Placement.docx]
-import 'package:ecommerce_app/screens/home_screen.dart';
+import 'package:articraft/screens/home_screen.dart';
 import 'package:flutter/material.dart';
 
 class OrderSuccessScreen extends StatelessWidget {

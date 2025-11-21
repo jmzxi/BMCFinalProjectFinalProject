@@ -1,6 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:ecommerce_app/screens/order_history_screen.dart'; // Added for convenience
+import 'package:articraft/screens/order_history_screen.dart'; // Added for convenience
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});

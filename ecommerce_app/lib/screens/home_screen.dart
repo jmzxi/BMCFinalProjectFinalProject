@@ -1,19 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:ecommerce_app/screens/admin_panel_screen.dart';
-import 'package:ecommerce_app/widgets/product_card.dart';
-import 'package:ecommerce_app/screens/product_detail_screen.dart';
-import 'package:ecommerce_app/providers/cart_provider.dart';
-import 'package:ecommerce_app/screens/cart_screen.dart';
+import 'package:articraft/screens/admin_panel_screen.dart';
+import 'package:articraft/widgets/product_card.dart';
+import 'package:articraft/screens/product_detail_screen.dart';
+import 'package:articraft/providers/cart_provider.dart';
+import 'package:articraft/screens/cart_screen.dart';
 import 'package:provider/provider.dart';
 import 'package:badges/badges.dart' as badges;
-
-// --- Imports from new modules ---
-import 'package:ecommerce_app/screens/profile_screen.dart'; // M13
-import 'package:ecommerce_app/screens/order_history_screen.dart'; // M13 (from doc)
-import 'package:ecommerce_app/widgets/notification_icon.dart'; // M17
-import 'package:ecommerce_app/screens/chat_screen.dart'; // M18
+import 'package:articraft/screens/profile_screen.dart'; // M13
+import 'package:articraft/screens/order_history_screen.dart'; // M13 (from doc)
+import 'package:articraft/widgets/notification_icon.dart'; // M17
+import 'package:articraft/screens/chat_screen.dart'; // M18
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

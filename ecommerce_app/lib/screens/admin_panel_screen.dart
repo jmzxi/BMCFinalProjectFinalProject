@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:ecommerce_app/screens/admin_order_screen.dart';
-import 'package:ecommerce_app/screens/admin_chat_list_screen.dart'; // M18
+import 'package:articraft/screens/admin_order_screen.dart';
+import 'package:articraft/screens/admin_chat_list_screen.dart'; // M18
 
 class AdminPanelScreen extends StatefulWidget {
   const AdminPanelScreen({super.key});

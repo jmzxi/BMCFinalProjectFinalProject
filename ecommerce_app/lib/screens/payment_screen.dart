@@ -1,5 +1,5 @@
-import 'package:ecommerce_app/providers/cart_provider.dart';
-import 'package:ecommerce_app/screens/order_success_screen.dart';
+import 'package:articraft/providers/cart_provider.dart';
+import 'package:articraft/screens/order_success_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

@@ -1,4 +1,4 @@
-name: ecommerce_app
+name: articraft
 description: "A new Flutter project."
 publish_to: 'none' 
 
@@ -23,7 +23,6 @@ dependencies:
   badges: ^3.1.2
   google_fonts: ^6.3.2
   shared_preferences: ^2.5.3
-  # ----------------------
 
 dev_dependencies:
   flutter_test:
@@ -34,18 +33,15 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-
-  # This path looks correct based on your file
   assets:
     - assets/images/
 
 flutter_icons:
   android: true
   ios: true
-  image_path: "assets/images/playstore.png"  # <-- Use your custom image
+  image_path: "assets/images/appstore.png"
   remove_alpha_ios: true
 
-# --- I've fixed the indentation in this block ---
 flutter_native_splash:
   color: "#FFFFFF" 
   image: assets/images/playstore.png 
@@ -53,5 +49,4 @@ flutter_native_splash:
     color: "#FFFFFF"
     image: assets/images/playstore.png
   
-  # This 'web: true' was mis-indented; I have fixed it.
   web: true

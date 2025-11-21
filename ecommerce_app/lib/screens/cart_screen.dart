@@ -1,5 +1,5 @@
-import 'package:ecommerce_app/providers/cart_provider.dart';
-import 'package:ecommerce_app/screens/payment_screen.dart'; // M16
+import 'package:articraft/providers/cart_provider.dart';
+import 'package:articraft/screens/payment_screen.dart'; // M16
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

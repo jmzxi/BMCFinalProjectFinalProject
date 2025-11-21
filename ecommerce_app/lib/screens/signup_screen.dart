@@ -1,4 +1,4 @@
-import 'package:ecommerce_app/screens/login_screen.dart';
+import 'package:articraft/screens/login_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart'; // From Module 4
 import 'package:cloud_firestore/cloud_firestore.dart'; // From Module 5

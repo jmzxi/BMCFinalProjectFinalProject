@@ -1,7 +1,7 @@
 // --- NEW FILE from Module 17 ---
 
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:ecommerce_app/screens/notifications_screen.dart';
+import 'package:articraft/screens/notifications_screen.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:badges/badges.dart' as badges;

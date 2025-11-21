@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:ecommerce_app/providers/cart_provider.dart';
+import 'package:articraft/providers/cart_provider.dart';
 import 'package:provider/provider.dart';
 
-// --- From Module 14: Converted to StatefulWidget ---
 class ProductDetailScreen extends StatefulWidget {
   final Map<String, dynamic> productData;
   final String productId;

@@ -2,7 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:ecommerce_app/widgets/order_card.dart'; 
+import 'package:articraft/widgets/order_card.dart'; 
 
 class OrderHistoryScreen extends StatelessWidget {
   const OrderHistoryScreen({super.key});
